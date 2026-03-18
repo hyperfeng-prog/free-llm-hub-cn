@@ -1,0 +1,42 @@
+{
+  "name": "free-llm-hub-cn",
+  "version": "1.0.0",
+  "description": "国内免费大模型 API 聚合 Hub - 集成智谱 AI、硅基流动、ModelScope 等优质免费 API",
+  "author": "畅享 <chanxiang@openclaw.ai>",
+  "license": "MIT",
+  "keywords": [
+    "AI",
+    "大模型",
+    "免费 API",
+    "智谱 AI",
+    "硅基流动",
+    "ModelScope",
+    "LLM"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/skills.git",
+    "directory": "skills/free-llm-hub-cn"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "peerDependencies": {
+    "openclaw": ">=1.0.0"
+  },
+  "clawhub": {
+    "category": "AI 工具",
+    "featured": false,
+    "price": 0,
+    "screenshots": [],
+    "changelog": "v1.0.0 - 初始版本，集成 3 家国内免费大模型 API 提供商"
+  }
+}

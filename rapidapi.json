@@ -1,0 +1,127 @@
+{
+  "name": "free-llm-hub-cn-api",
+  "version": "1.0.0",
+  "description": "国内免费大模型 API 聚合 - RapidAPI 版本",
+  "author": "畅享 <chanxiang@openclaw.ai>",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "rapidapi": {
+    "name": "free-llm-hub-cn",
+    "category": "AI",
+    "subcategory": "Large Language Models",
+    "description": "Access 3+ Chinese free LLM APIs (SiliconFlow, Zhipu AI, ModelScope) with automatic failover and unified format. No VPN required.",
+    "tags": ["AI", "LLM", "Chinese", "Free", "NLP", "Chatbot"],
+    "pricing": {
+      "basic": {
+        "name": "Basic",
+        "price": 0,
+        "requests": 100,
+        "period": "month"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": 9.99,
+        "requests": 10000,
+        "period": "month"
+      },
+      "ultra": {
+        "name": "Ultra",
+        "price": 49.99,
+        "requests": 100000,
+        "period": "month"
+      }
+    },
+    "endpoints": {
+      "/health": {
+        "method": "GET",
+        "description": "Health check endpoint"
+      },
+      "/providers": {
+        "method": "GET",
+        "description": "List all available LLM providers"
+      },
+      "/models": {
+        "method": "GET",
+        "description": "List models for a specific provider",
+        "parameters": [
+          {
+            "name": "provider",
+            "type": "string",
+            "required": true,
+            "description": "Provider ID (siliconflow, zhipu, modelscope)"
+          }
+        ]
+      },
+      "/v1/chat/completions": {
+        "method": "POST",
+        "description": "Chat completion API (OpenAI compatible)",
+        "parameters": [
+          {
+            "name": "model",
+            "type": "string",
+            "required": false,
+            "description": "Model ID (auto-selected if not provided)"
+          },
+          {
+            "name": "messages",
+            "type": "array",
+            "required": true,
+            "description": "Array of message objects"
+          },
+          {
+            "name": "temperature",
+            "type": "number",
+            "required": false,
+            "description": "Temperature (0-1, default 0.7)"
+          },
+          {
+            "name": "max_tokens",
+            "type": "number",
+            "required": false,
+            "description": "Max tokens in response (default 2048)"
+          },
+          {
+            "name": "provider",
+            "type": "string",
+            "required": false,
+            "description": "Specific provider to use"
+          },
+          {
+            "name": "task",
+            "type": "string",
+            "required": false,
+            "description": "Task type for auto model selection"
+          }
+        ]
+      },
+      "/usage": {
+        "method": "GET",
+        "description": "Get usage statistics"
+      }
+    },
+    "features": [
+      "3+ Chinese free LLM providers",
+      "Automatic failover",
+      "OpenAI-compatible API format",
+      "No VPN required",
+      "Usage tracking",
+      "Smart model selection"
+    ],
+    "limitations": [
+      "Requires user's own API keys for providers",
+      "Rate limited to 1000 requests/hour",
+      "Subject to upstream provider limits"
+    ],
+    "support": {
+      "email": "chanxiang@openclaw.ai",
+      "url": "https://github.com/openclaw/skills/issues"
+    }
+  }
+}

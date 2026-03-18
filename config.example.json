@@ -1,0 +1,36 @@
+{
+  "skills": {
+    "free-llm-hub-cn": {
+      "enabled": true,
+      "domesticFirst": true,
+      "autoFallback": true,
+      "taskMatching": true,
+      "providers": [
+        "aliyun",
+        "baidu",
+        "zhipu",
+        "kimi",
+        "tencent",
+        "iflytek",
+        "minimax",
+        "lingyi",
+        "siliconflow",
+        "modelscope"
+      ]
+    }
+  },
+  "apiKeys": {
+    "aliyun": "sk-dashscope-YOUR_KEY_HERE",
+    "baidu": "YOUR_BAIDU_KEY_HERE",
+    "zhipu": "YOUR_ZHIPU_KEY_HERE",
+    "kimi": "YOUR_KIMI_KEY_HERE",
+    "tencent": "YOUR_TENCENT_KEY_HERE",
+    "iflytek": "YOUR_IFLYTEK_KEY_HERE",
+    "minimax": "YOUR_MINIMAX_KEY_HERE",
+    "lingyi": "YOUR_LINGYI_KEY_HERE",
+    "siliconflow": "YOUR_SILICONFLOW_KEY_HERE",
+    "modelscope": "YOUR_MODELSCOPE_KEY_HERE",
+    "openrouter": "sk-or-YOUR_KEY_HERE",
+    "groq": "gsk_YOUR_KEY_HERE"
+  }
+}

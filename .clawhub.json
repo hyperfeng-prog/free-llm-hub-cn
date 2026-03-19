@@ -1,37 +1,21 @@
 {
-  "name": "free-llm-hub-cn",
-  "displayName": "FreeLLM Hub CN - 国内免费大模型 API 聚合",
+  "name": "FreeLLM Hub CN",
+  "slug": "free-llm-hub-cn",
   "version": "1.0.0",
-  "description": "集成智谱 AI、硅基流动、ModelScope 等 3 家国内优质免费大模型 API，自动切换、统一格式、用量统计",
-  "author": "畅享 <chanxiang@openclaw.ai>",
+  "description": "国内免费大模型 API 聚合 - 一键调用硅基流动、智谱 AI、ModelScope",
+  "author": "Leo",
   "license": "MIT",
-  "category": "AI 工具",
-  "tags": ["AI", "大模型", "免费 API", "智谱 AI", "硅基流动", "ModelScope", "LLM"],
-  "repository": "https://github.com/openclaw/skills/tree/main/skills/free-llm-hub-cn",
-  "homepage": "https://clawhub.ai/skills/free-llm-hub-cn",
-  "bugs": "https://github.com/openclaw/skills/issues",
-  "main": "index.js",
-  "engines": {
-    "node": ">=18.0.0",
-    "openclaw": ">=1.0.0"
-  },
-  "clawhub": {
-    "featured": true,
-    "price": 0,
-    "currency": "CNY",
-    "screenshots": [],
-    "demo": "node index.js providers",
-    "changelog": "v1.0.0 - 初始版本，集成 3 家国内免费大模型 API 提供商（硅基流动、智谱 AI、ModelScope）"
-  },
-  "keywords": [
-    "AI",
-    "大模型",
-    "免费 API",
-    "智谱 AI",
-    "硅基流动",
-    "ModelScope",
-    "LLM",
-    "国内 API",
-    "无需翻墙"
-  ]
+  "price": 0,
+  "category": "AI/ML",
+  "tags": ["ai", "llm", "china", "free", "api"],
+  "featured": true,
+  "rapidapi": {
+    "enabled": true,
+    "pricing": {
+      "free": {"requests": 100, "period": "day"},
+      "basic": {"price": 9.99, "requests": 10000, "period": "month"},
+      "pro": {"price": 29.99, "requests": 50000, "period": "month"},
+      "ultra": {"price": 99.99, "requests": 200000, "period": "month"}
+    }
+  }
 }
